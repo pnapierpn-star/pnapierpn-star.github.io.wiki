@@ -1,4 +1,6 @@
-Welcome [![Paul Napierskie – Synjyn Publishing](IMAGE_URL_HERE)](https://www.researchgate.net/profile/Paul-Napierskie)
+Welcome [![Paul Napierskie – Synjyn Publishing](
+<img width="1380" height="752" alt="image" src="https://github.com/user-attachments/assets/61a5e00d-a124-4c86-9ff9-20a5752b5c12" />
+](https://www.researchgate.net/profile/Paul-Napierskie)
  to the pnapierpn-star.github.io # Paul Napierskie
 
 **Paul Napierskie** is an American interdisciplinary anthropologist, writer, independent scholar, and musician based in Raymore, Missouri. His work explores cultural anthropology, modernist literature, environmental science, mythology, symbolic systems, and percussion.
